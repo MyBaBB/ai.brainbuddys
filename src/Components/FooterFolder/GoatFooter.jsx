@@ -26,7 +26,8 @@ const GoatFooter = () => {
         {/* FOOTER CONTENT LAYER */}
         <div className="relative z-10 h-full w-full">
           <span className="copyRightInstaller bg-transparent">
-            <a href="https://mybabb.com/youtubepagecatwoman">
+            <a href="https://mybabb.com/youtubepagecatwoman"
+            aria-label="Link to a cool catwoman video">
               <div
                 className="copyRightAnchorTag2 dataToolTipHybrid tipStylesHybrid"
                 data-tool-tip="Cool Cat Woman Video 👀"
@@ -57,9 +58,12 @@ const GoatFooter = () => {
             href="https://brainbuddys.com/blair"
             className="dataToolTipIndianGirl tipStylesIndianGirl"
             data-tool-tip="Ask Blair About Art"
+            aria-label="Link to Blair the Artist Girl"
           >
-            <span className="indianGirlBottom">
-              <img src={IndianGirl} alt="Nerdy Indian Coms Girl" />
+            <span className="indianGirlBottom ">
+              <img src={IndianGirl} alt="Nerdy Indian Coms Girl"
+              aria-label="Indian Girl Ready for Coms"
+              className="w-[95px] h-[95px]"  />
             </span>
           </a>
 
@@ -67,6 +71,7 @@ const GoatFooter = () => {
           <div className="goat relative m-auto h-fit w-fit">
             <button
               className="backToTopBtn"
+              aria-label="To the top of the page button"
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             >
               <GiGoat size={50} />
