@@ -1,0 +1,29 @@
+ {
+  "version": "1.0",
+  "name": "Here's Your Sign",
+  "description": "An interactive React and Vite web experience hosted by BrainBuddys.",
+  "url": "https://ai.brainbuddys.com/",
+  "entries": [
+    {
+      "url": "https://ai.brainbuddys.com/",
+      "type": "text/html",
+      "description": "Main website homepage"
+    },
+    {
+      "url": "https://ai.brainbuddys.com/robots.txt",
+      "type": "text/plain",
+      "description": "Search engine crawling instructions"
+    },
+    {
+      "url": "https://ai.brainbuddys.com/sitemap.xml",
+      "type": "application/xml",
+      "description": "Website sitemap"
+    },
+    {
+      "url": "https://ai.brainbuddys.com/llms.txt",
+      "type": "text/plain",
+      "description": "Website information for AI systems"
+    }
+  ]
+}
+ 

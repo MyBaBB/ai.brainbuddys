@@ -17,6 +17,7 @@ const GoatFooter = () => {
       <div
         className="footer-nature-top-banner relative"
         style={{ backgroundImage: `url(${TaosImage})` }}
+        aria-label="Reverse Button"
       >
         <SacrificeArtCC />
       </div>
