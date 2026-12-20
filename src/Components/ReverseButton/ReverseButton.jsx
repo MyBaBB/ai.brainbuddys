@@ -23,14 +23,14 @@ const ReverseButton = () => {
           onClick={() => window.history.back()}
         >
           <span className="absolute left-[50px] top-[42.5px] opacity-70">
-            <span className="spiralRotate" aria-label="Reverse Button">
+            <span className="spiralRotate" aria-hidden="true">
               <SiDreamstime size={53} />
             </span>
           </span>
 
           {/* REAL JSX TOOLTIP */}
           <div className="tooltipReact absolute left-[50px] top-[35px]">
-            <span className="spiralRotate" aria-label="Reverse Button">
+            <span className="spiralRotate" aria-hidden="true">
               <SiDreamstime size={53} />
             </span>
           </div>
